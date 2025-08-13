@@ -1,0 +1,11 @@
+date,product,region,revenue
+2025-04-01,Subscription,West,40296
+2025-04-02,Maintenance,West,40359
+2025-04-03,Training,East,16639
+2025-04-04,Consulting,East,31613
+2025-04-05,Maintenance,South,11182
+2025-04-06,Consulting,South,17618
+2025-04-07,Training,South,27739
+2025-04-08,Maintenance,West,18738
+2025-04-09,Training,West,34768
+2025-04-10,Training,East,8971
